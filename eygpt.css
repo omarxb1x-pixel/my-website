@@ -1,0 +1,50 @@
+nav ul li{
+    display: inline;
+    padding: 7px;
+    margin-left: 5px;
+
+
+}
+
+nav ul li a{
+    color: navy;
+   
+}
+#nav{
+    width: 450px;
+}
+
+nav ul {
+    border-radius: 10px;
+    color: black;
+    border-style: dashed;
+    background-color:sandybrown ;
+    border-width: 1px;
+    padding-top: 7.5px;
+    padding-bottom: 7.5px;
+}
+#b{
+    color: black;
+}
+#navy{
+    color: navy;
+}
+ body{
+    background-color: peachpuff;
+ }
+ table,th,td{
+    border: 5px solid honeydew;
+    border-collapse: collapse;
+ }
+ tr{
+    background-color: lightsteelblue;
+
+ }
+ th,td{
+    padding: 10px;
+    color: blue;
+ }
+
+ #Sasa{
+    padding: 10px;
+ }
